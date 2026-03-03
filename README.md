@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Java%20Dependency%20%26%20Debt%20Analysis&fontSize=38&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Online%20Bookstore%20Management%20System%20%7C%20SRE%20Assignment%202&descAlignY=60&descAlign=50&descSize=16&descColor=a0aec0" alt="header" width="100%"/>
-</div>
-
-<div align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=620&lines=Dependency+Mapping+%26+Technical+Debt+Analysis+%F0%9F%94%8D;Java+%7C+Maven+%7C+SonarQube+%7C+JUnit5+%F0%9F%9B%A0%EF%B8%8F;God+Service+Detection+%7C+Coupling+Metrics+%F0%9F%93%8A;SRE+Assignment+No.+2+%E2%80%94+FAST-NUCES+%F0%9F%8E%93" alt="Typing SVG" /></a>
 </div>
 
