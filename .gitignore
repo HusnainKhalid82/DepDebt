@@ -1,0 +1,24 @@
+# Maven build output
+OnlineBookstoreMS/target/
+
+# SonarQube local files
+.sonar/
+**/.sonar/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
+
+# JaCoCo
+jacoco.exec
